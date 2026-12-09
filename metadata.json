@@ -1,0 +1,6 @@
+{
+  "name": "VerdantOps.ai",
+  "description": "Unified Computer-Aided Facility Management (CAFM) and Energy Management System (EMS) for monitoring facilities, logging & assigning work orders, tracking environmental telemetry, sub-metering, and auditing utility bills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

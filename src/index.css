@@ -1,0 +1,76 @@
+@import url('https://fonts.cdnfonts.com/css/museo-sans');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Museo Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Museo Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Museo Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #1B4432;
+  --color-secondary: #52B788;
+  --color-accent: #113023;
+  --color-brand-dark: #EDF7F2;
+  --color-brand-sidebar: #DBEFE5;
+  --color-brand-card: #C7E4D5;
+  --color-brand-light: #F8F9FA;
+  --color-gold: #D69F3C;
+  
+  /* Dashboard Specific Overrides */
+  --dashboard-primary: #3A6351;
+  --dashboard-accent: #E2F0D9;
+  --dashboard-dark: #113023;
+  --dashboard-gold: #C8A45D;
+}
+
+.dashboard-theme {
+  --color-primary: var(--dashboard-primary);
+  --color-accent: var(--dashboard-accent);
+  --color-brand-dark: var(--dashboard-dark);
+  --color-brand-sidebar: #1C3F35;
+  --color-brand-card: #224D41;
+  --color-gold: var(--dashboard-gold);
+  background-color: var(--color-brand-dark);
+  color: var(--color-accent);
+}
+
+html, body {
+  background-color: var(--color-brand-light);
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Museo Sans", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Museo Sans", ui-sans-serif, system-ui, sans-serif;
+  font-style: normal;
+}
+
+.italic {
+  font-style: normal !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+button, [role="button"] {
+  cursor: pointer;
+}
+
+.glass {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.glass-dark {
+  background-color: color-mix(in srgb, var(--color-brand-dark) 30%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
